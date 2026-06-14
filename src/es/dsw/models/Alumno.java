@@ -1,4 +1,4 @@
-package es.dsw.app;
+package es.dsw.models;
 
 public class Alumno {
 
